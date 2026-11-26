@@ -1,0 +1,21 @@
+{
+  "uygulama": "Pynot",
+  "surum": "1.0.0",
+  "ana_format": "Markdown (.md)",
+  "gorunum_modlari": [
+    "Okuma (Derlenmiş)",
+    "Bölünmüş Ekran (Canlı Önizleme)",
+    "Düzenleme (Kaynak Kod)"
+  ],
+  "desteklenen_formatlar": {
+    "dokuman": [".md", ".markdown", ".mdx", ".txt"],
+    "tablo": [".csv", ".tsv"],
+    "veri_ve_ayar": [".json", ".yaml", ".yml", ".xml", ".ini", ".env"],
+    "yazilim_dilleri": [".py", ".js", ".ts", ".html", ".css", ".sql", ".cs", ".cpp", ".go", ".rs"]
+  },
+  "windows_entegrasyonu": {
+    "sag_tik_menusu": true,
+    "birlikte_ac_destegi": true,
+    "varsayilan_tema": "dark"
+  }
+}
